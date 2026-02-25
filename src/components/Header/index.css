@@ -1,0 +1,17 @@
+/* Write your CSS here*/
+.header-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.nav-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.popop{
+    background-color: #ffffff;
+    height: 100vh;
+}

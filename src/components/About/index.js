@@ -1,0 +1,15 @@
+import Header from '../Header'
+
+// Write your code here
+const About = () => (
+  <div>
+    <Header />
+    <div>
+      <img
+        src="https://assets.ccbp.in/frontend/react-js/about-lg-img.png"
+        alt="about"
+      />
+    </div>
+  </div>
+)
+export default About
